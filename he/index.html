@@ -479,7 +479,7 @@ function apply(l){
   document.getElementById("steps").innerHTML=t.steps.map((s,i)=>`<div class="step rv in"><span class="n">0${i+1}</span><div class="ic">${ICONS[i]}</div><b>${esc(s[0])}</b><span>${esc(s[1])}</span></div>`).join("");
   document.getElementById("gallery").innerHTML=[1,2,3,4].map(n=>`<img loading="lazy" src="../${ROOT}img/${l}/${n}.webp" width="480" height="853" alt="${esc("BabySafe – "+(n<4?t.steps[n-1][0]:t.steps[2][1]))}">`).join("");
   document.getElementById("scan").textContent=SCAN[l];
-  const v=document.getElementById("vid");v.src=ROOT+"video/BabySafe_anim_"+l+".mp4#t=4";
+  const v=document.getElementById("vid");const pv=l==="he"?"he":"en";v.poster=ROOT+"video/BabySafe_promo_"+pv+"_poster.jpg";v.src=ROOT+"video/BabySafe_promo_"+pv+".mp4";
   const g=GUIDE[l]?l:"en";
   document.querySelectorAll(".guide-link").forEach(a=>a.href=ROOT+"guides/"+g+".html");
   document.getElementById("guide").textContent=GUIDE[g];
