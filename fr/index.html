@@ -235,6 +235,13 @@ footer .sp{margin-inline-start:auto}
   .play{font-size:16px}
 }
 </style>
+<style>
+.shorts{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin:28px auto 0;max-width:980px}
+.short{position:relative;width:200px;aspect-ratio:9/16;border-radius:20px;overflow:hidden;background:#000;border:0;padding:0;cursor:pointer;box-shadow:0 20px 40px -20px rgba(22,41,74,.45)}
+.short img{width:100%;height:100%;object-fit:cover;display:block}
+.short span{position:absolute;inset:0;margin:auto;width:58px;height:58px;border-radius:50%;background:rgba(0,0,0,.6);color:#fff;font-size:24px;line-height:58px;text-align:center}
+.short iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+</style>
 </head>
 <body>
 <div class="freebar"><b data-x="b0">Gratuit pour toujours</b><span class="rest" id="fbrest">Sans pub · Sans inscription</span></div>
@@ -285,6 +292,8 @@ footer .sp{margin-inline-start:auto}
 <section id="video" style="padding-top:0"><div class="wrap center">
   <div class="head rv"><p class="kicker" data-t="video">Voir en action</p><h2 data-x="final">Une touche. Un rappel pour vérifier la banquette arrière.</h2></div>
   <div class="vbox rv"><video id="vid" controls="" playsinline="" preload="metadata"></video></div>
+  <div class="shorts rv"><button class="short" type="button" data-yt="EugziAo6gxs" aria-label="A gentle reminder to check the back seat"><img loading="lazy" src="https://i.ytimg.com/vi/EugziAo6gxs/hqdefault.jpg" alt="A gentle reminder to check the back seat"><span>&#9654;</span></button><button class="short" type="button" data-yt="7J9Jl5ou8Ng" aria-label="He got out of the car. What did he forget?"><img loading="lazy" src="https://i.ytimg.com/vi/7J9Jl5ou8Ng/hqdefault.jpg" alt="He got out of the car. What did he forget?"><span>&#9654;</span></button></div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "A gentle reminder to check the back seat", "description": "BabySafe – a free, gentle reminder to check the back seat every time you leave your car.", "thumbnailUrl": "https://i.ytimg.com/vi/EugziAo6gxs/hqdefault.jpg", "uploadDate": "2026-12-26", "duration": "PT16S", "embedUrl": "https://www.youtube.com/embed/EugziAo6gxs"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "He got out of the car. What did he forget?", "description": "BabySafe – a free reminder to check the back seat every time you leave your car.", "thumbnailUrl": "https://i.ytimg.com/vi/7J9Jl5ou8Ng/hqdefault.jpg", "uploadDate": "2026-12-15", "duration": "PT26S", "embedUrl": "https://www.youtube.com/embed/7J9Jl5ou8Ng"}</script><script>document.querySelectorAll(".short").forEach(function(b){b.addEventListener("click",function(){b.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="'+b.getAttribute("aria-label")+'"></iframe>';},{once:true});});</script>
 </div></section>
 
 <section id="faq" class="faq" style="padding-top:0"><div class="wrap">
