@@ -39,3 +39,4 @@ BabySafe היא אפליקציה חינמית ופשוטה לאנדרואיד ש
 - [Heatstroke in children: warning signs and first aid](https://gilalon10.github.io/gilalon10-babysafe-store-assets/guides/heatstroke-signs-children-en.html)
 - [You see a child alone in a car: what to do, step by step](https://gilalon10.github.io/gilalon10-babysafe-store-assets/guides/child-alone-in-car-en.html)
 - [Rear-seat reminders in new cars vs phone apps: an honest comparison](https://gilalon10.github.io/gilalon10-babysafe-store-assets/guides/rear-seat-reminder-vs-app-en.html)
+- [Ask your daycare to call you: absence-call policies and how to set one up](https://gilalon10.github.io/gilalon10-babysafe-store-assets/guides/daycare-absence-call-en.html)
